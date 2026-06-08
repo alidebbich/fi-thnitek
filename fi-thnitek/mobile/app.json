@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "Fi Thnitek",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "scheme": "fithnitek",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#18191C"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fithnitek.mobile",
+      "infoPlist": {
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": ["fithnitek"]
+          }
+        ]
+      },
+      "config": {
+        "googleSignIn": {
+          "reservedClientId": "YOUR_IOS_CLIENT_ID_HERE.apps.googleusercontent.com"
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#18191C"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.fithnitek.mobile",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "fithnitek"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+      "config": {
+        "googleSignIn": {
+          "certificateHash": "YOUR_SHA1_FINGERPRINT_HERE"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "googleWebClientId": "964036534072-a6sitvc1dq71uh2crhs97dst5lv4thib.apps.googleusercontent.com"
+    }
+  }
+}
